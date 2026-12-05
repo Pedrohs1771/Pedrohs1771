@@ -5,6 +5,7 @@
 I build fast, inspectable developer tools, AI agent integrations, MCP servers, static recompilation toolchains, and native Linux/Windows utilities.
 
 - **Portfolio:** [pedrohs1771.github.io](https://pedrohs1771.github.io)
+- **X (Twitter):** [@Pedrohs1771](https://x.com/Pedrohs1771)
 - **Primary Stack:** `C++20` · `Rust` · `Python` · `TypeScript` · `GLSL` · `Linux (Arch)`
 
 ---
